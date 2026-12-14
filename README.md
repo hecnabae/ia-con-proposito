@@ -4,7 +4,7 @@
 
 ¿Puede un asistente redactar respuestas a clientes? ¿Y enviarlas sin revisión? Esta guía ayuda a identificar qué cambia entre ambas decisiones y qué conviene comprobar antes de iniciar un piloto.
 
-[Descargar la skill en ZIP](https://github.com/hecnabae/ia-con-proposito/raw/v0.1.0/dist/ai-governance-check-v0.1.0.zip) · [Leer o copiar las instrucciones](skills/ai-governance-check/SKILL.md) · [Ver dos informes](docs/ejemplos.md)
+**[Manual de uso paso a paso](docs/manual-de-uso.md)** · [Descargar la skill en ZIP](https://github.com/hecnabae/ia-con-proposito/raw/v0.1.0/dist/ai-governance-check-v0.1.0.zip) · [Leer o copiar las instrucciones](skills/ai-governance-check/SKILL.md) · [Ver dos informes](docs/ejemplos.md)
 
 ## Empieza en un chat
 
