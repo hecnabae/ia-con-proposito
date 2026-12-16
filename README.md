@@ -2,15 +2,15 @@
 
 Dos skills gratuitas de IA con Propósito para usar desde un chat o un agente compatible con Agent Skills.
 
-## Software Agent Governance · v0.1.0
+## Software Agent Governance · v0.2.0
 
-¿Puede un agente proponer una arquitectura, editar código o integrar un cambio? Genera un primer **libro de gobernanza para agentes de software** con reglas por tarea, entregables, criterios de aceptación y decisiones pendientes.
+Genera un **libro de gobernanza común para todos tus proyectos de software**. Define cómo deben especificar, diseñar, programar, probar y revisar los agentes. Incluye un anexo de buenas prácticas verificables por cada lenguaje que utilice el equipo.
 
-**[Manual de uso y libro de ejemplo](docs/gobernanza-agentes.md)** · [Descargar ZIP](https://github.com/hecnabae/ia-con-proposito/raw/main/dist/software-agent-governance-v0.1.0.zip) · [Copiar instrucciones](skills/software-agent-governance/SKILL.md)
+**[Manual de uso y libro de ejemplo](docs/gobernanza-agentes.md)** · [Descargar ZIP](https://github.com/hecnabae/ia-con-proposito/raw/main/dist/software-agent-governance-v0.2.0.zip) · [Copiar instrucciones](skills/software-agent-governance/SKILL.md)
 
 Copia las instrucciones desde el título hasta el final en tu asistente y añade tu caso. También puedes descomprimir el ZIP en el directorio de skills de tu agente.
 
-> Aplica software-agent-governance. Genera un borrador para un equipo que delega la especificación, el diseño, la programación y las pruebas. Los agentes pueden proponer cambios. Solo las personas pueden integrarlos o desplegarlos.
+> Aplica software-agent-governance. Redacta el libro común para todos nuestros proyectos. Usamos Java, Python y TypeScript. Los agentes pueden proponer cambios. Solo las personas pueden integrarlos o desplegarlos.
 
 El documento está pensado para revisión humana. Las reglas propuestas requieren validación del equipo y su redacción no configura permisos técnicos.
 
