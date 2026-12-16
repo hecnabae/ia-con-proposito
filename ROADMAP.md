@@ -2,6 +2,8 @@
 
 La v0.1.0 de AI Governance Check cubre la evaluación inicial de un proceso empresarial.
 
+Software Agent Governance v0.1.0 genera un borrador de libro de gobernanza para equipos que delegan tareas de desarrollo de software en agentes.
+
 La siguiente revisión priorizará probar las dos modalidades de uso en distintos agentes, registrar diferencias y ajustar las preguntas que generen confusión.
 
 Después se estudiarán estas herramientas según la demanda y el valor demostrado en casos reales.
