@@ -6,7 +6,7 @@ Dos skills gratuitas de IA con Propósito para usar desde un chat o un agente co
 
 ¿Puede un agente proponer una arquitectura, editar código o integrar un cambio? Genera un primer **libro de gobernanza para agentes de software** con reglas por tarea, entregables, criterios de aceptación y decisiones pendientes.
 
-**[Guía y libro de ejemplo](docs/gobernanza-agentes.md)** · [Descargar ZIP](https://github.com/hecnabae/ia-con-proposito/raw/main/dist/software-agent-governance-v0.1.0.zip) · [Copiar instrucciones](skills/software-agent-governance/SKILL.md)
+**[Manual de uso y libro de ejemplo](docs/gobernanza-agentes.md)** · [Descargar ZIP](https://github.com/hecnabae/ia-con-proposito/raw/main/dist/software-agent-governance-v0.1.0.zip) · [Copiar instrucciones](skills/software-agent-governance/SKILL.md)
 
 Copia las instrucciones desde el título hasta el final en tu asistente y añade tu caso. También puedes descomprimir el ZIP en el directorio de skills de tu agente.
 
