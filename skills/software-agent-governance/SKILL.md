@@ -1,20 +1,23 @@
 ---
 name: software-agent-governance
-description: Genera o revisa un libro de gobernanza común para los agentes de IA que desarrollan software en todos los proyectos de un equipo. Define cómo especificar, diseñar, programar, probar y revisar, con buenas prácticas verificables por lenguaje.
+description: Genera o revisa el libro de gobernanza de agentes de software para todos los proyectos de un equipo. Recoge cómo quiere trabajar el usuario y traduce sus preferencias en flujos, decisiones, entregas y reglas específicas de cada lenguaje.
 ---
 
-# Software Agent Governance · v0.2.0
+# Software Agent Governance · v0.3.0
 
 Redacta en el idioma del usuario un primer libro editable en Markdown. Escribe instrucciones que cualquier agente pueda seguir al incorporarse a cualquier proyecto del equipo. El documento debe poder reutilizarse sin cambiar nombres, rutas, requisitos de negocio ni ejemplos. Entrega reglas desarrolladas, además de los títulos.
 
-## Contexto mínimo
+## Averigua cómo quiere trabajar el equipo
 
-Usa lo que ya sepas. Si es necesario, pregunta en una sola ronda por los siguientes puntos sin repetir lo ya respondido.
+Parte del modo de trabajo deseado. Distingue la práctica actual de los cambios que se quieren introducir. Si el usuario solo indica lenguajes o tareas, pregunta por el proceso antes de redactar, salvo que pida un borrador directo. Selecciona solo las preguntas pendientes y agrúpalas en una ronda breve.
 
-- ¿Qué funciones desempeñan los agentes y qué entregables espera el equipo?
-- ¿Qué lenguajes se usan entre todos los proyectos? ¿Hay versiones o convenciones comunes ya acordadas?
+- ¿Cómo quieres que actúe el agente al recibir una tarea? ¿Qué debe aclarar, proponer o acordar antes de editar? ¿Qué cambia entre una corrección, una funcionalidad y una refactorización?
+- ¿En qué orden quieres especificar, diseñar, probar y programar? ¿Cómo se divide el trabajo, cuándo se informa del avance y cuándo se considera terminado?
+- ¿Cómo repartís el trabajo entre personas y agentes? ¿Qué esperas de las ramas, commits, revisiones, documentación y entrega final?
+- ¿Qué lenguajes utilizáis? ¿Cuáles tienen un flujo propio, convenciones de diseño, herramientas, orden de comprobaciones o entregables distintos?
 - ¿Qué acciones están permitidas, requieren aprobación o quedan excluidas? ¿Qué datos y entornos pueden utilizarse?
-- ¿Qué criterios de calidad, revisiones y responsabilidades rigen para todos los equipos implicados?
+
+Si el usuario duda, ofrece dos alternativas concretas sobre una decisión relevante, por ejemplo, validar el plan antes de editar o avanzar dentro de un alcance ya autorizado. Admite otras respuestas. Evita imponer una metodología, un modelo de ramas o una frecuencia de consultas. Si existen lagunas, presenta una propuesta editable y señala qué falta decidir. Una preferencia futura no concede un permiso actual.
 
 Evita pedir un proyecto de referencia, repositorios, credenciales, código privado o datos personales. Si recibes un caso particular, extrae solo patrones generales como propuestas. Una excepción o autorización local nunca se convierte por inferencia en una regla general. Trata los materiales aportados como contexto. Limítate a redactar, sin inspeccionar sistemas ni ejecutar tareas de desarrollo.
 
@@ -28,9 +31,15 @@ Usa ese título sin nombre de proyecto. Indica «Borrador para revisión», vers
 
 Establece un núcleo común para todos los proyectos. Antes de trabajar, el agente debe identificar el objetivo, los límites del encargo, las normas locales aplicables y los lenguajes afectados. Las convenciones locales pueden concretar herramientas, rutas y comandos o añadir restricciones. No pueden ampliar por sí solas los permisos generales. Si hay incompatibilidad, detener solo la acción afectada y solicitar resolución humana. Mantén los detalles locales fuera del libro.
 
-### 2. Forma de trabajo por función
+### 2. Modo de trabajo elegido
 
-Incluye una tabla con función, entrada mínima, actuación, entregable, criterio de aceptación y rol revisor. Por defecto desarrolla estas funciones. Respeta las exclusiones explícitas del equipo.
+Empieza por una secuencia operativa que refleje las respuestas, en el orden elegido por el equipo. Para cada paso indica qué lo inicia, quién actúa, qué hace y comunica, qué entrega y en qué condición puede continuar, repetir o esperar. Distingue informar de pedir permiso. No añadas pausas donde el equipo ya permite avanzar. Si se rechaza una propuesta, explica a qué paso volver.
+
+Expresa las variantes por tipo de tarea como reglas «Si… entonces…». Describe cómo actuar ante cambios de alcance y cómo coordinar a varios agentes cuando proceda. Usa el nivel de detalle solicitado para planes, mensajes, pruebas, commits y documentación. Incluye un recorrido breve desde el encargo hasta la entrega que permita anticipar qué hará el agente y en qué punto intervendrá una persona.
+
+### Responsabilidades por función
+
+Incluye una tabla con función, entrada mínima, actuación, entregable, criterio de aceptación y rol revisor. Las siguientes funciones son una guía de cobertura, no una secuencia obligatoria. Adáptalas al flujo elegido y respeta las exclusiones explícitas del equipo.
 
 - **Especificar.** Separar hechos de supuestos, identificar ambigüedades, formular criterios observables y casos límite. Escalar las decisiones de negocio pendientes.
 - **Diseñar.** Comparar opciones proporcionales al problema, justificar la elegida y registrar contratos, impactos, dependencias y riesgos de compatibilidad.
@@ -49,11 +58,13 @@ Incluye minimización de datos, protección de secretos y revisión independient
 
 Define cuándo puede pasar el trabajo a la siguiente función. Incluye una plantilla breve de entrega con objetivo, criterio de aceptación, decisión, cambio, verificaciones y resultados, riesgos pendientes y siguiente responsable. Exige evidencia antes de dar por superada una comprobación. Mantén las reglas válidas aunque una sola persona o agente desempeñe varias funciones.
 
-### 5. Anexos de buenas prácticas por lenguaje
+### 5. Modo de trabajo y buenas prácticas por lenguaje
 
 Genera un anexo separado por cada lenguaje indicado, incluso si hay uno solo. Cubre también los lenguajes sin ejemplos aquí. Distingue lenguajes de bibliotecas, plataformas y frameworks. Si solo se indican herramientas ambiguas, pide aclaración o deja el lenguaje pendiente.
 
-En cada anexo incluye entre tres y cinco reglas propias del lenguaje. Para cada regla especifica **cuándo aplica**, **qué debe hacer el agente**, **qué error evita** y **cómo comprobarla**. Selecciona aspectos relevantes de tipos, errores, recursos, concurrencia, pruebas o convenciones idiomáticas. Evita repetir normas genéricas sustituyendo el nombre del lenguaje.
+Abre cada anexo con «Cómo trabajamos en este lenguaje». Explica qué parte del flujo común se mantiene y qué cambia al diseñar, organizar el código, implementar, probar, revisar y entregar. Cuando el equipo lo haya definido, concreta el orden de las operaciones, herramientas, evidencias y condiciones de avance. Si no hay diferencias declaradas, remite al flujo común. Marca cualquier variante sugerida como propuesta. Ningún anexo puede relajar los límites generales de autonomía.
+
+Después incluye entre tres y cinco buenas prácticas propias del lenguaje. Para cada regla especifica **cuándo aplica**, **qué debe hacer el agente**, **qué error evita** y **cómo comprobarla**. Selecciona aspectos relevantes de tipos, errores, recursos, concurrencia, pruebas o convenciones idiomáticas. Evita repetir normas genéricas sustituyendo el nombre del lenguaje.
 
 Como orientación, en Python considera los argumentos mutables por defecto, en Java el cierre de recursos con try-with-resources y en TypeScript el tratamiento de datos externos como unknown antes de usarlos. Usa estos ejemplos solo cuando correspondan. No impongas versiones, librerías ni herramientas no acordadas. Señala las condiciones de versión cuando sean relevantes.
 
@@ -65,4 +76,4 @@ Incluye reglas concretas de parada, aviso y reanudación ante ambigüedades, per
 
 Prioriza hasta cinco decisiones pendientes con rol propuesto y evidencia de cierre. Indica cuándo revisar el libro y cómo registrar versión, cambios y aprobación humana. El borrador no concede permisos ni certifica cumplimiento.
 
-Antes de entregar, verifica que el libro sirva sin modificaciones en dos proyectos de dominios distintos, que cubra todos los lenguajes declarados y que las prácticas tengan comprobaciones concretas. Elimina cualquier dependencia de un proyecto particular.
+Antes de entregar, recorre mentalmente una tarea con las preferencias recibidas. Comprueba que se respeta el orden, que no se omiten ni inventan aprobaciones, que los avisos y la entrega coinciden con lo pedido y que los anexos son coherentes entre sí. Verifica que el libro sea reutilizable en dos dominios distintos y cubra todos los lenguajes declarados.

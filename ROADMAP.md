@@ -2,7 +2,7 @@
 
 La v0.1.0 de AI Governance Check cubre la evaluación inicial de un proceso empresarial.
 
-Software Agent Governance v0.2.0 genera un libro común para todos los proyectos del equipo, con reglas de trabajo para los agentes y anexos de buenas prácticas por lenguaje.
+Software Agent Governance v0.3.0 genera un libro común para todos los proyectos del equipo, con el modo de trabajo elegido por el equipo, sus variantes y buenas prácticas por lenguaje.
 
 La siguiente revisión priorizará probar las dos modalidades de uso en distintos agentes, registrar diferencias y ajustar las preguntas que generen confusión.
 

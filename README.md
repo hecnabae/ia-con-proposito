@@ -2,11 +2,11 @@
 
 Dos skills gratuitas de IA con Propósito para usar desde un chat o un agente compatible con Agent Skills.
 
-## Software Agent Governance · v0.2.0
+## Software Agent Governance · v0.3.0
 
-Genera un **libro de gobernanza común para todos tus proyectos de software**. Define cómo deben especificar, diseñar, programar, probar y revisar los agentes. Incluye un anexo de buenas prácticas verificables por cada lenguaje que utilice el equipo.
+Genera un **libro de gobernanza común para todos tus proyectos de software**. La skill pregunta cómo quieres que trabajen los agentes y concreta los pasos, las aprobaciones, los avisos y la entrega. Cada lenguaje tiene su propio flujo de trabajo y buenas prácticas verificables.
 
-**[Manual de uso y libro de ejemplo](docs/gobernanza-agentes.md)** · [Descargar ZIP](https://github.com/hecnabae/ia-con-proposito/raw/main/dist/software-agent-governance-v0.2.0.zip) · [Copiar instrucciones](skills/software-agent-governance/SKILL.md)
+**[Manual de uso y libro de ejemplo](docs/gobernanza-agentes.md)** · [Descargar ZIP](https://github.com/hecnabae/ia-con-proposito/raw/main/dist/software-agent-governance-v0.3.0.zip) · [Copiar instrucciones](skills/software-agent-governance/SKILL.md)
 
 Copia las instrucciones desde el título hasta el final en tu asistente y añade tu caso. También puedes descomprimir el ZIP en el directorio de skills de tu agente.
 

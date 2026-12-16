@@ -1,6 +1,6 @@
 # Manual de uso de Software Agent Governance
 
-**Edición gratuita · v0.2.0** · [Descargar ZIP](https://github.com/hecnabae/ia-con-proposito/raw/main/dist/software-agent-governance-v0.2.0.zip) · [Copiar instrucciones](../skills/software-agent-governance/SKILL.md)
+**Edición gratuita · v0.3.0** · [Descargar ZIP](https://github.com/hecnabae/ia-con-proposito/raw/main/dist/software-agent-governance-v0.3.0.zip) · [Copiar instrucciones](../skills/software-agent-governance/SKILL.md)
 
 Genera una vez el **libro de gobernanza de agentes de software** de tu equipo. El mismo documento describe cómo deben trabajar los agentes en todos los proyectos. Cada agente aplica las reglas comunes y consulta los anexos de los lenguajes que vaya a utilizar.
 
@@ -14,7 +14,11 @@ La skill redacta el libro. Para que otros agentes lo sigan, tendrás que facilit
 
 Si tienes la v0.1.0, utiliza la nueva versión para generalizar el libro anterior. Revisa qué decisiones eran exclusivas de un proyecto antes de adoptar el resultado. Si la aplicación no reconoce la skill, utiliza la primera opción.
 
-## 2. Describe cómo trabaja tu equipo
+## 2. Define cómo quieres que trabajen los agentes
+
+Puedes empezar con una entrevista breve. Si ya tienes un libro anterior, facilita la versión que puedas compartir y señala qué quieres conservar o cambiar.
+
+> Aplica software-agent-governance. Antes de redactar el libro, pregúntame cómo quiero que se comporte un agente desde que recibe el encargo hasta que lo entrega. Si tengo dudas, dame opciones concretas. Distingue lo que hacemos hoy de lo que queremos cambiar.
 
 Piensa en las reglas que deberían seguir vigentes al cambiar de producto, cliente o repositorio. Usa un entorno autorizado y describe roles, permisos y prácticas sin compartir secretos, código privado ni datos personales.
 
@@ -25,15 +29,22 @@ Aplica software-agent-governance. Redacta en Markdown un único libro de
 gobernanza para todos nuestros proyectos de software.
 
 Los agentes se encargan de [funciones].
+Hoy trabajamos así [práctica actual]. Queremos cambiar [objetivo].
+Al recibir una tarea, quiero que el agente [primer paso].
+Antes de editar debe [aclaraciones, plan o aprobación, si procede].
+El orden de trabajo que queremos es [pasos y condiciones para avanzar].
+Para errores, funcionalidades y refactorizaciones cambia [diferencias].
+Debe informarnos [cuándo y cómo] y detenerse si [condiciones].
+Trabajamos con [ramas, commits y revisiones]. La entrega debe incluir [contenido].
 Nuestros lenguajes son [lista de lenguajes y versiones si están acordadas].
+En cada lenguaje cambia [orden de trabajo, herramientas y evidencias].
 En todos los proyectos exigimos [criterios de calidad y entregables].
 Los agentes pueden [acciones autorizadas y límites].
 Necesitan aprobación para [acciones y rol que aprueba].
 Tienen prohibido [acciones, datos y entornos].
 
-Incluye reglas comunes y un anexo de buenas prácticas verificables por
-lenguaje. Separa las normas vigentes de las propuestas y deja pendientes
-las decisiones que falten.
+Describe el flujo común y añade por lenguaje el modo de trabajo y las
+buenas prácticas verificables. Separa lo vigente de lo propuesto.
 ```
 
 Sustituye los corchetes. Si prefieres omitir las preguntas iniciales, añade «Redacta directamente con lo que sabes». Si aún desconoces los lenguajes, puedes empezar con el núcleo común.
@@ -46,6 +57,14 @@ Prueba este ejemplo ficticio en lugar de la plantilla anterior.
 Aplica software-agent-governance y redacta el borrador directamente.
 Utilizamos Java, Python y TypeScript en distintos productos.
 Los agentes especifican, diseñan, programan, prueban y revisan.
+Para funcionalidades nuevas, esperamos que presenten criterios y diseño
+y que el responsable técnico los apruebe antes de editar. Para errores
+ya autorizados, deben empezar con una prueba que reproduzca el fallo
+y corregirlo sin esperar otra aprobación si no cambia el alcance.
+Queremos avisos solo ante bloqueos y al entregar. Sin commits automáticos.
+En Java compilamos antes de ejecutar pruebas. En Python ejecutamos primero
+la prueba afectada y después la suite. En TypeScript comprobamos los
+tipos antes de las pruebas. Queremos los resultados en la entrega.
 Pueden editar una rama asignada y ejecutar pruebas aisladas con datos
 ficticios. Solo las personas pueden aprobar, integrar y desplegar.
 Los agentes no acceden a producción. Exigimos evidencias de las pruebas.
@@ -55,13 +74,28 @@ Los agentes no acceden a producción. Exigimos evidencias de las pruebas.
 
 ### Libro de gobernanza de agentes de software
 
-**Borrador para revisión.** Versión interna, fecha y responsable pendientes. Los permisos y las funciones indicados por el equipo se recogen en el apartado 3. Las demás reglas son propuestas para revisión.
+**Borrador para revisión.** Versión interna, fecha y responsable pendientes. El equipo ha indicado el flujo del apartado 2, los permisos del apartado 3 y la secuencia de comprobaciones de cada lenguaje. Las demás reglas son propuestas para revisión.
 
 #### 1. Alcance y aplicación
 
 Aplica este libro en todos los proyectos. Antes de empezar, identifica el resultado esperado, las restricciones locales y los lenguajes afectados. Consulta en cada repositorio sus comandos de prueba y convenciones de formato. Si una instrucción local contradice el libro, pausa la acción afectada y pide una decisión al responsable.
 
-#### 2. Forma de trabajo por función
+#### 2. Modo de trabajo elegido
+
+**Flujo indicado por el equipo**
+
+| Situación | Actuación del agente | Cuándo avanzar |
+| --- | --- | --- |
+| Funcionalidad nueva | Presenta al responsable técnico los criterios de aceptación y el diseño antes de editar | Espera su aprobación. Si pide cambios, revisa la propuesta y vuelve a presentarla |
+| Error con corrección autorizada | Escribe una prueba que reproduzca el problema y confirma que falla por el motivo esperado | Si lo reproduce, corrige dentro del alcance autorizado sin pedir otra aprobación. Si no, comunica el bloqueo |
+| Implementación | Edita la rama asignada y sigue el orden de comprobaciones de cada lenguaje | Si cambia el alcance, detén la parte afectada y solicita una decisión |
+| Entrega | Informa del cambio, las pruebas y los riesgos. Deja los cambios sin commit | La persona responsable decide si aprueba e integra |
+
+Limita las comunicaciones a las decisiones necesarias, los bloqueos y la entrega. Al comunicar un bloqueo, explica qué impide continuar y qué respuesta necesitas.
+
+**Ejemplo de recorrido.** Recibes una corrección autorizada en Python. Reproduces el fallo con una prueba aislada, corriges el código, repites la prueba y ejecutas la suite. Entregas el cambio sin commit, con los resultados antes y después. Si descubres que la corrección exige cambiar un contrato fuera del encargo, consulta antes de modificarlo.
+
+**Responsabilidades propuestas por función**
 
 | Función | Entrada | Acción y entregable | Criterio de aceptación | Revisor propuesto |
 | --- | --- | --- | --- | --- |
@@ -96,6 +130,8 @@ Aplica solo los anexos pertinentes. En un cambio que afecte a varios lenguajes, 
 
 ##### Java
 
+**Cómo trabajamos.** Compila antes de ejecutar las pruebas. Repite la compilación después de modificar el código. Entrega por separado el resultado de compilación y el de las pruebas. Si la compilación falla, indica qué pruebas quedan pendientes.
+
 | Cuándo | Regla | Error que evita | Comprobación |
 | --- | --- | --- | --- |
 | El método abre un recurso AutoCloseable y es responsable de cerrarlo | Usa try-with-resources | Dejar recursos abiertos ante una excepción | Simula un fallo durante el uso y verifica que se llama a close |
@@ -104,6 +140,8 @@ Aplica solo los anexos pertinentes. En un cambio que afecte a varios lenguajes, 
 
 ##### Python
 
+**Cómo trabajamos.** Ejecuta primero la prueba afectada. Tras el cambio, comprueba el caso específico antes de lanzar la suite. Entrega ambos resultados para distinguir el comportamiento corregido de posibles regresiones.
+
 | Cuándo | Regla | Error que evita | Comprobación |
 | --- | --- | --- | --- |
 | Una función necesita una lista nueva por llamada | Usa None como valor predeterminado si está disponible y crea la lista dentro | Compartir estado entre llamadas | Invoca dos veces sin argumento y verifica que la segunda lista está vacía al comenzar |
@@ -111,6 +149,8 @@ Aplica solo los anexos pertinentes. En un cambio que afecte a varios lenguajes, 
 | Se consume un generador | Evita recorrerlo dos veces si necesitas los mismos elementos | Obtener un segundo recorrido vacío | Prueba con un generador de un solo uso, además de una lista |
 
 ##### TypeScript
+
+**Cómo trabajamos.** Ejecuta la comprobación de tipos antes de las pruebas de comportamiento. Registra ambos resultados por separado. Si falla la comprobación de tipos, comunica el bloqueo y qué pruebas faltan.
 
 | Cuándo | Regla | Error que evita | Comprobación |
 | --- | --- | --- | --- |
@@ -134,7 +174,7 @@ Registra cada excepción local por separado con motivo, alcance, responsable y c
 
 ## 4. Revisa y reutiliza el libro
 
-1. **Comprueba su alcance.** Lee las reglas pensando primero en una aplicación web y después en un proceso por lotes. Si una regla depende de una ruta, un cliente o una función de negocio, trasládala a la documentación local.
+1. **Simula dos encargos.** Recorre una corrección y una funcionalidad nueva. Comprueba qué haría primero el agente, cuándo te escribiría y qué recibirías al final. Repite el ejercicio en dos productos distintos y traslada las particularidades de cada repositorio a su documentación local.
 2. **Revisa los anexos.** Comprueba que cada lenguaje tiene prácticas concretas y verificables. Valida su compatibilidad con las versiones que utilizáis.
 3. **Acuerda los permisos.** Contrasta las propuestas con los responsables y con la configuración real. El documento por sí solo no otorga permisos ni certifica que los controles estén implantados.
 4. **Mantén una copia de referencia.** Guarda el libro revisado en la documentación compartida del equipo. Registra su versión y facilita el documento a los agentes mediante las instrucciones compartidas de tu herramienta o adjuntándolo al inicio de cada conversación.
